@@ -446,7 +446,7 @@ def mine_transcript():
 
     while True:
         filter_list = input(
-            '\nWould you like to use a "Known Words" filter? (Y/N)\n\n>>  ').lower().strip()
+            '\n    Would you like to use a "Known Words" filter? (Y/N)\n\n>>  ').lower().strip()
         if filter_list == 'y':
 
             # try to open the Known Words list for the language choice, if it fails, prompt user to continue without a Known Words list, try again, or return to main menu
@@ -471,7 +471,7 @@ def mine_transcript():
     # process the text to isolate words, count them, and print a filtered list of words with their counts
     results, counts = analyze_transcript(text, stop_words, known_words, ignore_words)
 
-    lines_choice = input(f'\nWould you like to display an example sentence? (Y/N)\n\n>>  ').lower().strip()
+    lines_choice = input(f'\n    Would you like to display an example sentence? (Y/N)\n\n>>  ').lower().strip()
 
     number_width = len(str(len(results)))
     page = 0
