@@ -32,6 +32,7 @@ chris
 clap
 close
 crush
+da
 daddy
 damn
 delicious
@@ -75,6 +76,7 @@ in
 it's
 jeday
 jowny
+júpiter
 karol
 keeper
 kingz
@@ -124,6 +126,7 @@ selena
 sexy
 she
 shorty
+so
 sofía
 sorry
 star
@@ -146,6 +149,7 @@ uah
 uh
 uoh
 uro
+venus
 vo'a
 waiting
 wall

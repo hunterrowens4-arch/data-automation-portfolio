@@ -180,9 +180,9 @@ def copy_ignored_list():
     try:
         shutil.copy(f'filters/ignore_words/ignore_words_global.txt',
                     f'filters/ignore_words/ignore_words_global_backup.txt')
-        print(f'\nCreating a backup of your ignored words list.')
+        print(f'\n  Creating a backup of your ignored words list.')
     except:
-        print(f'Creating ignore_words_global.txt')
+        print(f'  Creating ignore_words_global.txt')
 
 def copy_words_list(words_list, language):
     try:
@@ -287,6 +287,7 @@ def import_transcript():
             continue
         else:
             media_import = media_import_path.name
+            break
 
     print_subheader('IMPORT TRANSCRIPT')
     title_import = input(f'    What is the title of the transcript?\n\n>>  ').lower().strip()
@@ -553,7 +554,8 @@ def save_ignored_list(ignore_words):
     with open(f'filters/ignore_words/ignore_words_global.txt', 'w', encoding='utf-8') as f:
         for word in ignore_words:
             f.write(f'{word}\n')
-    print(f'The list is now {len(ignore_words)} words long.')
+    print(f'  The list is now {len(ignore_words)} words long.')
+    pause()
 
 def save_words_list(list_name, words_list, language):
     with open(f'filters/{list_name}/{list_name}_{language}.txt', 'w', encoding='utf-8') as f:
