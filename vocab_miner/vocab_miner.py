@@ -278,8 +278,16 @@ def get_transcript_text():
     return text_import
 
 def import_transcript():
-    language_import = get_language()
-    media_import = get_media_type(language_import).name
+    while True:
+        language_import = get_language()
+        if language_import == 'b':
+            return
+        media_import_path = get_media_type(language_import)
+        if media_import_path == 'b':
+            continue
+        else:
+            media_import = media_import_path.name
+
     print_subheader('IMPORT TRANSCRIPT')
     title_import = input(f'    What is the title of the transcript?\n\n>>  ').lower().strip()
     print_subheader('IMPORT TRANSCRIPT')
