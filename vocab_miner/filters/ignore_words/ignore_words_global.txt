@@ -91,12 +91,16 @@ main
 make
 man
 maps
+maserati
+mercedes
 mhm
 mia
+miami
 mirror
 mmm
 money
 more
+moët
 munch
 munch
 nah
@@ -108,6 +112,7 @@ oh
 on
 ozuna
 pa
+pa'l
 paris
 paris
 party

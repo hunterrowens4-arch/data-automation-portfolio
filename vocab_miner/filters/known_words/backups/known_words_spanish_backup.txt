@@ -8,6 +8,7 @@ adentro
 adicto
 ahora
 ahí
+aire
 album
 alguien
 algún
@@ -86,6 +87,7 @@ cel
 centenares
 cerca
 chingar
+cien
 científico
 cifras
 claros
@@ -95,10 +97,14 @@ colombiana
 come
 comentan
 comentarles
+comenzar
 comerte
 comiéndote
 compartió
+comprendemos
+comprender
 compro
+confiado
 congreso
 conmigo
 conoce
@@ -106,6 +112,7 @@ conocen
 conocerlo
 conoces
 consumiendo
+contado
 contigo
 contra
 controla
@@ -126,6 +133,7 @@ crédito
 cualquier
 cubana
 cuenta
+cuento
 cuerpo
 culo
 culpa
@@ -136,6 +144,7 @@ dado
 darle
 darte
 das
+deben
 debo
 decir
 decirte
@@ -193,6 +202,7 @@ enamorando
 enamorar
 enamorarme
 encanta
+encantador
 encendió
 encima
 encontramo
@@ -223,7 +233,9 @@ están
 estás
 europea
 exceso
+exisatarán
 existen
+existió
 explicarte
 explícale
 extraña
@@ -238,15 +250,19 @@ flow
 forma
 foto
 fotos
+francos
 frenchie
 frío
 fue
+fuera
 fuimo
 fuiste
 fuma
 fácil
+gana
 ganas
 gente
+geranios
 givenchy
 gradúo
 gran
@@ -259,12 +275,14 @@ gusta
 gustamos
 gustan
 gustas
+habitaba
 habla
 hablando
 hablar
 hablaron
 hablas
 hablo
+había
 habían
 hace
 hacer
@@ -272,6 +290,7 @@ hacerlo
 hacerte
 haces
 hacíamos
+hadas
 hago
 han
 hasta
@@ -281,9 +300,11 @@ hermosa
 hice
 hicimos
 hiciste
+historia
 hizo
 hora
 hoy
+hubiera
 iba
 igual
 ilusión
@@ -293,7 +314,9 @@ importa
 importancia
 importante
 impuso
+indulgentes
 infiel
+informas
 instagram
 instinto
 internacional
@@ -301,6 +324,7 @@ interrupciones
 intocable
 invitación
 ir
+irritarlas
 itachi
 jamás
 jodió
@@ -358,6 +382,7 @@ millón
 mintiendo
 mira
 mismo
+molestarán
 momento
 mucha
 muchacho
@@ -373,9 +398,12 @@ mía
 música
 nadie
 necesario
+necesitaba
 necesito
 negar
 negrito
+niño
+niños
 noche
 nombre
 normal
@@ -385,6 +413,7 @@ nuestro
 nuevo
 nunca
 número
+números
 ocasión
 odio
 ojos
@@ -419,6 +448,7 @@ paso
 pasó
 paz
 pelo
+pena
 pensando
 pensar
 pequeños
@@ -450,10 +480,12 @@ poodle
 porque
 porqué
 posiciones
+preferido
 prefiere
 prefieres
 prefiero
 preguntan
+preguntas
 preguntó
 primer
 primera
@@ -475,9 +507,12 @@ punto
 queda
 quedarme
 quedarte
+quedarán
 querer
+querido
 quería
 quien
+quienes
 quiere
 quieren
 quieres
@@ -487,6 +522,7 @@ quítate
 razones
 razón
 real
+realidad
 recuerdo
 reina
 relación
@@ -504,6 +540,7 @@ rosados
 ruso
 sabe
 sabemos
+saben
 saber
 sabes
 sabía
@@ -591,6 +628,7 @@ vea
 veces
 ven
 vengas
+ventanas
 venía
 veo
 ver
