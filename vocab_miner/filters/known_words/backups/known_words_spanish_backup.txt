@@ -1,6 +1,7 @@
 2023
 abraza
 acabe
+acompaña
 acuerdo
 acá
 además
@@ -86,6 +87,7 @@ causa
 cel
 centenares
 cerca
+champaña
 chingar
 cien
 científico
@@ -165,11 +167,13 @@ detalles
 diabla
 diablo
 dialogando
+diamantes
 dice
 dicen
 dices
 diciendo
 dictador
+diez
 difícil
 diga
 digan
@@ -226,6 +230,7 @@ esencial
 estaba
 estamos
 estar
+estilo
 estos
 estoy
 estudiao
@@ -324,6 +329,7 @@ interrupciones
 intocable
 invitación
 ir
+irme
 irritarlas
 itachi
 jamás
@@ -344,6 +350,7 @@ llamar
 llamo
 llamó
 llego
+llevo
 llorar
 loco
 luz
@@ -503,6 +510,7 @@ puede
 pueden
 puedes
 puedo
+pues
 punto
 queda
 quedarme
@@ -547,6 +555,7 @@ sabía
 sale
 sales
 salga
+salgo
 seguir
 segunda
 seguramente
@@ -640,6 +649,7 @@ vestirse
 vez
 vi
 viajar
+viaje
 vida
 viene
 vino

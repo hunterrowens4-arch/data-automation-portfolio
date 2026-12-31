@@ -1,5 +1,6 @@
 aarne
 addy
+akiki
 antonio
 anuel
 ao
@@ -30,6 +31,7 @@ cause
 cheese
 chris
 clap
+claus
 close
 crush
 da
@@ -64,6 +66,7 @@ he
 hello
 her
 hey
+holafly
 hood
 huh
 hustler
@@ -108,7 +111,9 @@ name
 nasty
 nicole
 number
+nutella
 oh
+okay
 on
 ozuna
 pa
@@ -124,8 +129,10 @@ pre
 prrr
 ra
 rus
+s
 sabi
 same
+santa
 say
 selena
 sexy
